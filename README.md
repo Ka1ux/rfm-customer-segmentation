@@ -1,6 +1,6 @@
 # 🎯 Segmentação RFM + Análise de Coorte
 
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![seaborn](https://img.shields.io/badge/seaborn-4C72B0) ![License](https://img.shields.io/badge/License-MIT-green)
+![CI](https://github.com/Ka1ux/rfm-customer-segmentation/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![seaborn](https://img.shields.io/badge/seaborn-4C72B0) ![License](https://img.shields.io/badge/License-MIT-green)
 
 Projeto de **Análise de Dados** voltado a marketing: segmenta a base de clientes
 pelo modelo **RFM** (Recência, Frequência, valor Monetário) e mede a **retenção
