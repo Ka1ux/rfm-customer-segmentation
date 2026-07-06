@@ -1,5 +1,7 @@
 # 🎯 Segmentação RFM + Análise de Coorte
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![seaborn](https://img.shields.io/badge/seaborn-4C72B0) ![License](https://img.shields.io/badge/License-MIT-green)
+
 Projeto de **Análise de Dados** voltado a marketing: segmenta a base de clientes
 pelo modelo **RFM** (Recência, Frequência, valor Monetário) e mede a **retenção
 por coorte** ao longo do tempo.
@@ -61,3 +63,17 @@ python src/03_coorte.py
 ## 📓 Notebook
 
 Versão em Jupyter Notebook (já executada, com saídas e gráficos): [`notebook.ipynb`](notebook.ipynb).
+
+## 🧠 Habilidades demonstradas
+
+- **Segmentação de clientes** com modelo RFM
+- **Análise de coorte** e retenção
+- Agregações e transformações com pandas
+- Visualização (heatmap, gráficos de barras)
+
+---
+
+### 👤 Autor
+**Kauã Barroso** — Estudante de Engenharia de Computação, focado em Dados e IA.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kau%C3%A3barroso/)
