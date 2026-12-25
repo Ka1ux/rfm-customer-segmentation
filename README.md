@@ -6,7 +6,6 @@ Projeto de **Análise de Dados** voltado a marketing: segmenta a base de cliente
 pelo modelo **RFM** (Recência, Frequência, valor Monetário) e mede a **retenção
 por coorte** ao longo do tempo.
 
-> Vaga alvo: **Analista de Dados Júnior**
 
 ## 🎯 Objetivo
 Ajudar o time de marketing/CRM a saber **para quem falar e como**: quem são os
